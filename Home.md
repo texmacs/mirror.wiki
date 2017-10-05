@@ -1,1 +1,12 @@
-Welcome to the texmacs wiki!
+## PR Guide
+Please submit PR against the master branch. Currently, PRs won't be directly accepted on Github. We will `git apply` the patch into SVN repo if the PR is accepted. And we will close the PR and change the title to `[SVN] xxx` after applying the PR.
+
+## Develop Guide
+
+| Platform | Production Ready | Build System | Documentation | Related |
+|----------|-----------------|--------------|----------------|----------|
+| GNU/Linux | no             | CMake        |                |           |
+| GNU/Linux | yes            | Autotools    |                |           |
+| MacOS     | no             | CMake        |                | @sadhen   |
+| MacOS     | yes            |              |                |            |
+| Windows   | yes             |              |                |           |
