@@ -7,6 +7,6 @@ Please submit PR against the master branch. Currently, PRs won't be directly acc
 |----------|-----------------|--------------|----------------|----------|
 | GNU/Linux | no             | CMake        |                |           |
 | GNU/Linux | yes            | Autotools    |                |           |
-| MacOS     | no     | CMake  | [Build-with-CMake-on-MacOS] | @sadhen   |
+| MacOS     | no     | CMake  | [Build-with-CMake-on-MacOS](https://github.com/texmacs/texmacs/wiki/Build-with-CMake-on-MacOS) | @sadhen   |
 | MacOS     | yes            |              |                |            |
 | Windows   | yes             |              |                |           |
