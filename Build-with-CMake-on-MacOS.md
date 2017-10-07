@@ -19,7 +19,9 @@ brew install guile@1.8.rb
 git clone git@github.com:texmacs/texmacs.git
 cd texmacs/src
 mkdir build && cd build
-cmake ..
+
+cmake ..  # many build options can be specified here
+
 make -j8
 make install
 ```
