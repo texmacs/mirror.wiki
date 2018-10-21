@@ -1,1 +1,0 @@
-Import the project via CMakeLists.txt
